@@ -1,11 +1,16 @@
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 import random
 import re
-from langchain.schema import Document
+from langchain_core.documents import Document
 from agents.grader import GraderAgent
 
 class PracticeAgent:
     def __init__(self, documents: list[Document], grader: GraderAgent):
         self.questions = self._extract_questions(documents)
+        # Build fast lookup: question -> answer
+        self._question_map = {q["question"]: q["answer"] for q in self.questions}
         self.grader = grader
 
     def _extract_questions(self, docs):
@@ -30,13 +35,11 @@ class PracticeAgent:
         return random.choice(self.questions)
 
     def grade_answer(self, question, student_answer):
-        match = next((q for q in self.questions if q["question"] == question), None)
+        # Fast O(1) lookup
+        match = self._question_map.get(question)
         if not match:
             return "⚠️ Question not found.", ""
 
-        correct = self._clean_answer(match["answer"])
-        print("💬 Student Answer:", student_answer)
-        print("✅ Correct Answer:", correct)
-
+        correct = self._clean_answer(match)
         feedback = self.grader.grade(question, student_answer, correct)
         return feedback, correct

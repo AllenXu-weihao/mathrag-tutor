@@ -1,0 +1,195 @@
+{
+  "main": {
+    "id": "d0806f46288deb7a",
+    "type": "split",
+    "children": [
+      {
+        "id": "79ba007a741ab056",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a1d14c15d341d7ef",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "微积分-微分方程.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "微积分-微分方程"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "5769e58314b0a155",
+    "type": "split",
+    "children": [
+      {
+        "id": "921e52cb2bebcfc3",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "5bd0b94d3aa99039",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "040cc69dd39b2fed",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "af170b45b59e3181",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "5badc903d4d449be",
+    "type": "split",
+    "children": [
+      {
+        "id": "56cf4a34e5667386",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "f7c94943a454c552",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "微积分-微分方程.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "微积分-微分方程 的反向链接列表"
+            }
+          },
+          {
+            "id": "336bbc26cf981e4c",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "微积分-微分方程.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "微积分-微分方程 的出链列表"
+            }
+          },
+          {
+            "id": "4e0d2d00e8ab2688",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "e4c47e6da76fd62a",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "添加笔记属性"
+            }
+          },
+          {
+            "id": "a5a00acb35827858",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "微积分-微分方程.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "微积分-微分方程 的大纲"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "bases:新建数据库": false
+    }
+  },
+  "active": "a1d14c15d341d7ef",
+  "lastOpenFiles": [
+    "线性代数-方程组.md",
+    "微积分-级数.md",
+    "微积分-导数.md",
+    "微积分-多元微积分.md",
+    "离散数学-图论.md",
+    "概率统计-数理统计.md"
+  ]
+}

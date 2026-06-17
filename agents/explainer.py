@@ -18,7 +18,7 @@ class ExplainerAgent:
             f"\n\nQuestion: {question}\n\nTopic:"
         )
         try:
-            result_raw = self.llm(prompt)
+            result_raw = self.llm.invoke(prompt)
             result = result_raw.strip().lower()
             print("\n======================")
             print("🔎 QUESTION:", question)

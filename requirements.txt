@@ -1,5 +1,8 @@
-langchain>=0.1.0
-chromadb>=0.4.0
-sentence-transformers
-transformers
-torch
+langchain>=1.0.0
+langchain-core>=1.4.0
+langchain-classic>=1.0.0
+langchain-ollama>=1.1.0
+langchain-text-splitters>=1.1.0
+streamlit
+scikit-learn
+numpy

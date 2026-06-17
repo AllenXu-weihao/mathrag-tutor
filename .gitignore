@@ -1,7 +1,36 @@
+# Python
 __pycache__/
 *.pyc
-.env
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Virtual env
+venv/
 .venv/
-chroma_math_db/
-.ipynb_checkpoints/
+env/
+
+# IDE
+.vs/
+.vscode/
+.idea/
+
+# OS
 .DS_Store
+Thumbs.db
+
+# Chroma / Vector DB (large binary files)
+chroma_math_db/
+chroma_math_db_full/
+chroma_math_db_test/
+
+# Environment
+.env
+.env.local
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Streamlit
+.streamlit/secrets.toml
